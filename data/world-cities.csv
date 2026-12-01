@@ -543,6 +543,7 @@ Mendoza,Argentina,Mendoza,3844421
 Marcos Juárez,Argentina,Cordoba,3844899
 Malargüe,Argentina,Mendoza,3845181
 Machagai,Argentina,Chaco,3845330
+Luján de Cuyo,Argentina,Mendoza,3845393
 Lincoln,Argentina,Buenos Aires,3846864
 Libertador General San Martín,Argentina,Jujuy,3846915
 Las Varillas,Argentina,Cordoba,3847613
@@ -640,32 +641,30 @@ Ciudad de Las Heras,Argentina,Mendoza,12594578
 Rawson,Argentina,San Juan,13452524
 Pago Pago,American Samoa,Eastern District,5881576
 Döbling,Austria,Vienna,2600996
-Wolfsberg,Austria,Carinthia,2760910
 Wilten,Austria,Tyrol,2761164
 Wiener Neustadt,Austria,Lower Austria,2761353
 Vienna,Austria,Vienna,2761369
 Wetzelsdorf,Austria,Styria,2761436
 Wels,Austria,Upper Austria,2761524
 Villach,Austria,Carinthia,2762372
-Traun,Austria,Upper Austria,2763423
 Telfs,Austria,Tyrol,2763810
 Straßgang,Austria,Styria,2764178
 Stockerau,Austria,Lower Austria,2764279
 Steyr,Austria,Upper Austria,2764359
 Simmering,Austria,Vienna,2765028
+Schwechat,Austria,Lower Austria,2765388
 Sankt Pölten,Austria,Lower Austria,2766429
 Sankt Peter,Austria,Styria,2766446
 Sankt Peter,Austria,Carinthia,2766447
 Sankt Martin,Austria,Carinthia,2766522
 Salzburg,Austria,Salzburg,2766824
-Saalfelden am Steinernen Meer,Austria,Salzburg,2766922
 Pradl,Austria,Tyrol,2768442
-Perchtoldsdorf,Austria,Lower Austria,2769110
 Ottakring,Austria,Vienna,2769359
 Mödling,Austria,Lower Austria,2771335
 Meidling,Austria,Vienna,2771706
 Lustenau,Austria,Vorarlberg,2772173
 Linz,Austria,Upper Austria,2772400
+Krems an der Donau,Austria,Lower Austria,2773549
 Klosterneuburg,Austria,Lower Austria,2773913
 Klagenfurt am Wörthersee,Austria,Carinthia,2774326
 Innsbruck,Austria,Tyrol,2775220
@@ -680,14 +679,11 @@ Fünfhaus,Austria,Vienna,2779139
 Floridsdorf,Austria,Vienna,2779469
 Feldkirch,Austria,Vorarlberg,2779674
 Essling,Austria,Vienna,2779912
-Eisenzicken,Austria,Burgenland,2780180
 Eggenberg,Austria,Styria,2780361
 Dornbirn,Austria,Vorarlberg,2780741
 Bregenz,Austria,Vorarlberg,2781503
-Bludenz,Austria,Vorarlberg,2781680
 Baden,Austria,Lower Austria,2782067
 Aspern,Austria,Vienna,2782315
-Ansfelden,Austria,Upper Austria,2782480
 Amstetten,Austria,Lower Austria,2782555
 Favoriten,Austria,Vienna,8063098
 Donaustadt,Austria,Vienna,11903636
@@ -1182,6 +1178,8 @@ Shāhbāzpur Town,Bangladesh,Chittagong,1188204
 Sarishābāri,Bangladesh,Mymensingh Division,1188569
 Sakhipur,Bangladesh,Dhaka Division,1189056
 Raojān,Bangladesh,Chittagong,1189638
+Rājāsan,Bangladesh,Dhaka Division,1190284
+Purba Narsinghapur,Bangladesh,Dhaka Division,1190723
 Phultala,Bangladesh,Khulna Division,1191139
 Pālang,Bangladesh,Dhaka Division,1191368
 Pār Naogaon,Bangladesh,Rajshahi Division,1192366
@@ -1192,12 +1190,16 @@ Mātuail,Bangladesh,Dhaka Division,1194575
 Maijdi,Bangladesh,Chittagong,1195434
 Lakshmīpur,Bangladesh,Chittagong,1196292
 Kesabpur,Bangladesh,Khulna Division,1197895
+Kāsipur,Bangladesh,Dhaka Division,1198237
+Karnapāra,Bangladesh,Dhaka Division,1198385
 Kafrul,Bangladesh,Dhaka Division,1199503
+Jirāba,Bangladesh,Dhaka Division,1199862
 Gazipur,Bangladesh,Dhaka Division,1200109
 Jāmirdia,Bangladesh,Mymensingh Division,1200303
 Hājīganj,Bangladesh,Chittagong,1201753
 Habirbāri,Bangladesh,Mymensingh Division,1201792
 Gopālganj,Bangladesh,Dhaka Division,1202120
+Genda,Bangladesh,Dhaka Division,1202702
 Farīdpur,Bangladesh,Dhaka Division,1203344
 Dukuria,Bangladesh,Dhaka Division,1203762
 Dohazāri,Bangladesh,Chittagong,1203878
@@ -1256,6 +1258,7 @@ Mirpur Model Thana,Bangladesh,Dhaka Division,11395976
 Gulshan,Bangladesh,Dhaka Division,11876505
 Motijheel,Bangladesh,Dhaka Division,13589478
 Jessore Cantonment,Bangladesh,Khulna Division,13715450
+Bank Colony,Bangladesh,Dhaka Division,13731988
 Zwijndrecht,Belgium,Flanders,2783081
 Zwevegem,Belgium,Flanders,2783089
 Zottegem,Belgium,Flanders,2783175
@@ -4161,7 +4164,7 @@ Horad Zhodzina,Belarus,Minsk,618800
 Zhlobin,Belarus,Homyel' Voblasc',618806
 Žytkavičy,Belarus,Homyel' Voblasc',618815
 Zaslawye,Belarus,Minsk,619066
-Vitebsk,Belarus,Vitebsk,620127
+Viciebsk,Belarus,Vitebsk,620127
 Vileyka,Belarus,Minsk,620181
 Vaukavysk,Belarus,Grodnenskaya,620391
 Svetlogorsk,Belarus,Homyel' Voblasc',621074
@@ -4188,7 +4191,7 @@ Minsk,Belarus,Minsk City,625144
 Mazyr,Belarus,Homyel' Voblasc',625324
 Mar’ina Gorka,Belarus,Minsk,625409
 Maladziečna,Belarus,Minsk,625625
-Mahilyow,Belarus,Mogilev,625665
+Mahilioŭ,Belarus,Mogilev,625665
 Lyepyel’,Belarus,Vitebsk,625743
 Luninyets,Belarus,Brest,625818
 Logoysk,Belarus,Minsk,625972
@@ -4213,6 +4216,8 @@ Baranovichi,Belarus,Brest,630429
 Bobruysk,Belarus,Mogilev,630468
 Oshmyany,Belarus,Grodnenskaya,630515
 Fanipol,Belarus,Minsk,6846555
+Uschod,Belarus,Minsk City,8019660
+Kamiennaja Horka,Belarus,Minsk City,13732802
 San Pedro,Belize,Belize District,3581164
 San Ignacio,Belize,Cayo District,3581194
 Orange Walk,Belize,Orange Walk District,3581514
@@ -5516,7 +5521,7 @@ Burqin,China,Xinjiang,1529574
 Bohu,China,Xinjiang,1529584
 Beitun,China,Xinjiang,1529594
 Baijiantan,China,Xinjiang,1529626
-Ālā'ĕr,China,Xinjiang,1529641
+Aral,China,Xinjiang,1529641
 Jinshanlu,China,Xinjiang,1529651
 Aqsu,China,Xinjiang,1529660
 Oymak,China,Xinjiang,1538338
@@ -9227,6 +9232,7 @@ Bad Bentheim,Germany,Lower Saxony,2953552
 Bad Aibling,Germany,Bavaria,2953558
 Backnang,Germany,Baden-Wurttemberg,2953568
 Babenhausen,Germany,Hesse,2953770
+Babelsberg,Germany,Brandenburg,2953775
 Aurich,Germany,Lower Saxony,2954006
 Augsburg,Germany,Bavaria,2954172
 Auerbach,Germany,Saxony,2954602
@@ -9326,7 +9332,9 @@ Misburg-Nord,Germany,Lower Saxony,11808385
 Sachsenheim,Germany,Baden-Wurttemberg,11951298
 Petershausen-West,Germany,Baden-Wurttemberg,11952858
 Kronberg Tal,Germany,Hesse,12035575
+Stern,Germany,Brandenburg,12123488
 Remseck am Neckar,Germany,Baden-Wurttemberg,12188617
+Krämpfervorstadt,Germany,Thuringia,12495315
 Blankenfelde-Mahlow,Germany,Brandenburg,13526830
 Tadjoura,Djibouti,Tadjourah,220782
 Obock,Djibouti,Obock,221527
@@ -9380,6 +9388,7 @@ Hjørring,Denmark,North Denmark,2620214
 Hillerød,Denmark,Capital Region,2620320
 Herning,Denmark,Central Jutland,2620425
 Helsingør,Denmark,Capital Region,2620473
+Hellerup,Denmark,Capital Region,2620516
 Hedensted,Denmark,Central Jutland,2620583
 Hedehusene,Denmark,Capital Region,2620587
 Haderslev,Denmark,South Denmark,2620964
@@ -10391,7 +10400,6 @@ Villanueva de la Cañada,Spain,Madrid,3105247
 Vilagarcía de Arousa,Spain,Galicia,3105575
 Vilafranca del Penedès,Spain,Catalonia,3105600
 Vila-seca,Spain,Catalonia,3105803
-Vilaseca,Spain,Catalonia,3105805
 Viladecans,Spain,Catalonia,3105935
 Vigo,Spain,Galicia,3105976
 Vic,Spain,Catalonia,3106050
@@ -12906,6 +12914,7 @@ Sinchu Alagi,Gambia,Western,12640503
 Yende Millimou,Guinea,Faranah,2414170
 Wendou Borou,Guinea,Boke Region,2414341
 Tougué,Guinea,Labe Region,2414545
+Tomba kanssa,Guinea,Kankan Region,2414635
 Télimélé,Guinea,Kindia,2414926
 Siguiri,Guinea,Kankan Region,2415703
 Sangarédi,Guinea,Boke Region,2416085
@@ -14129,6 +14138,7 @@ Sderot,Israel,Southern District,293619
 Sakhnīn,Israel,Northern District,293655
 Rosh Ha‘Ayin,Israel,Central District,293690
 Rishon LeTsiyyon,Israel,Central District,293703
+Rekhasim,Israel,Haifa,293721
 Reẖovot,Israel,Central District,293725
 Ramla,Israel,Central District,293768
 Ramat HaSharon,Israel,Tel Aviv,293783
@@ -14158,6 +14168,7 @@ Nazareth,Israel,Northern District,294098
 Nahariyya,Israel,Northern District,294117
 Migdal Ha‘Emeq,Israel,Northern District,294210
 Mevasseret Tsiyyon,Israel,Jerusalem,294245
+Mazkeret Batya,Israel,Central District,294303
 Majd el Kurūm,Israel,Northern District,294373
 Maghār,Israel,Northern District,294387
 Lod,Israel,Central District,294421
@@ -14169,6 +14180,7 @@ Kafr Qari‘,Israel,Haifa,294605
 Kafr Mandā,Israel,Northern District,294608
 Kafr Kannā,Israel,Northern District,294610
 Judeida Makr,Israel,Northern District,294622
+Jisr ez Zarqā,Israel,Haifa,294626
 H̱olon,Israel,Tel Aviv,294751
 Hod HaSharon,Israel,Central District,294760
 Herzliya,Israel,Tel Aviv,294778
@@ -14179,6 +14191,7 @@ Givatayim,Israel,Tel Aviv,294999
 Gedera,Israel,Central District,295064
 Gan Yavne,Israel,Central District,295080
 Ganei Tikva,Israel,Central District,295089
+Even Yehuda,Israel,Central District,295122
 Eṭ Ṭīra,Israel,Central District,295127
 Eṭ Ṭaiyiba,Israel,Central District,295130
 Ar Rayna,Israel,Northern District,295174
@@ -14201,6 +14214,8 @@ Acre,Israel,Northern District,295721
 Afula,Israel,Northern District,295740
 West Jerusalem,Israel,Jerusalem,7498240
 Rahat,Israel,Southern District,8184212
+Laqiyya,Israel,Southern District,8184241
+Segev Shalom,Israel,Southern District,8184332
 Modiin Ilit,Israel,Jerusalem,8199378
 Ariel,Israel,Judea and Samaria Area,8199394
 Tel Sheva‘,Israel,Southern District,8310136
@@ -14211,6 +14226,7 @@ Shoham,Israel,Central District,8428283
 El‘ad,Israel,Central District,8428480
 Yehud-Monosson,Israel,Tel Aviv,10227184
 Kadima Zoran,Israel,Central District,11524864
+Maale Iron,Israel,Northern District,11979755
 Kiryat Ono,Israel,Tel Aviv,12031840
 Binyamina-Giv'at Ada,Israel,Haifa,12156557
 Douglas,Isle of Man,Douglas,3042237
@@ -14450,7 +14466,6 @@ Tevāram,India,Tamil Nadu,1254712
 Terdāl,India,Karnataka,1254727
 Teonthar,India,Madhya Pradesh,1254732
 Thenkasi,India,Tamil Nadu,1254744
-Teni,India,Tamil Nadu,1254745
 Thenali,India,Andhra Pradesh,1254757
 Tellicherry,India,Kerala,1254780
 Telhāra,India,Maharashtra,1254787
@@ -17419,6 +17434,7 @@ Piranvādi,India,Karnataka,10941133
 Kurikuppi,India,Karnataka,10973824
 Thirunavaya,India,Kerala,11002689
 Nohsa,India,Bihar,11011454
+Sabalpur,India,Bihar,11027750
 Kandāri,India,Maharashtra,11031613
 Bodupāl,India,Telangana,11038551
 Pīrzādagūda,India,Telangana,11038553
@@ -18001,6 +18017,7 @@ Charipara,India,Tripura,13494749
 Kanpur Cantonment,India,Uttar Pradesh,13645699
 Nani Daman,India,Dadra and Nagar Haveli and Daman and Diu,13665129
 Cooper's Camp,India,West Bengal,13731844
+Baeiapur,India,Uttar Pradesh,13732932
 Zaxo,Iraq,Duhok,89570
 Umm Qaşr,Iraq,Basra,89824
 Ţūz Khūrmātū,Iraq,Salah ad Din,90026
@@ -18011,6 +18028,7 @@ Sumayl,Iraq,Duhok,90532
 Sīnah,Iraq,Duhok,90708
 Ash Sharqāt,Iraq,Salah ad Din,91057
 Shaqlāwah,Iraq,Erbil,91083
+Seyid Sadiq,Iraq,Sulaymaniyah,91283
 Sāmarrā’,Iraq,Salah ad Din,91597
 Pīrmām,Iraq,Erbil,91696
 Şafwān,Iraq,Basra,91772
@@ -18157,9 +18175,9 @@ Tabriz,"Iran, Islamic Republic of",East Azerbaijan,113646
 Tabas,"Iran, Islamic Republic of",Yazd Province,113659
 Surian,"Iran, Islamic Republic of",Fars,113723
 Nūr,"Iran, Islamic Republic of",Mazandaran,113797
-Şowme‘eh Sarā,"Iran, Islamic Republic of",Gilan Province,113860
+Ṣowme‘eh Sarā,"Iran, Islamic Republic of",Gilan Province,113860
 Sonqor,"Iran, Islamic Republic of",Kermanshah Province,114049
-Eqbālīyeh,"Iran, Islamic Republic of",Qazvin Province,114106
+Eqbāliyeh,"Iran, Islamic Republic of",Qazvin Province,114106
 Sirjan,"Iran, Islamic Republic of",Kerman,114259
 Sīāhkal,"Iran, Islamic Republic of",Gilan Province,114489
 Shūshtar,"Iran, Islamic Republic of",Khuzestan,114584
@@ -18329,6 +18347,7 @@ Gorgān,"Iran, Islamic Republic of",Golestan,132892
 Gonbad-e Kāvūs,"Iran, Islamic Republic of",Golestan,132938
 Gonābād,"Iran, Islamic Republic of",Razavi Khorasan,132961
 Golpāyegān,"Iran, Islamic Republic of",Isfahan,133037
+Gīlān-e Gharb,"Iran, Islamic Republic of",Kermanshah Province,133345
 Gerāsh,"Iran, Islamic Republic of",Fars,133595
 Pārsiān,"Iran, Islamic Republic of",Hormozgan,133852
 Gotvand,"Iran, Islamic Republic of",Khuzestan,133884
@@ -18347,6 +18366,7 @@ Fāẕelābād,"Iran, Islamic Republic of",Golestan,134636
 Fasā,"Iran, Islamic Republic of",Fars,134721
 Fārsān,"Iran, Islamic Republic of",Chaharmahal and Bakhtiari,134762
 Farrāshband,"Iran, Islamic Republic of",Fars,134781
+Farīmān,"Iran, Islamic Republic of",Razavi Khorasan,134809
 Evaz,"Iran, Islamic Republic of",Fars,135053
 Estahbān,"Iran, Islamic Republic of",Fars,135094
 Eslāmābād-e Gharb,"Iran, Islamic Republic of",Kermanshah Province,135175
@@ -19135,7 +19155,9 @@ Cesano Boscone,Italy,Lombardy,6534280
 Tor Lupara,Italy,Lazio,6534284
 Esquilino,Italy,Lazio,6545157
 Torvaianica,Italy,Lazio,6620312
-Quartiere Otto,Italy,Lombardy,6693840
+Barona,Italy,Lombardy,6693829
+Città Studi,Italy,Lombardy,6693835
+Greco,Italy,Lombardy,6693847
 Infernetto,Italy,Lazio,6698332
 Casal Palocco,Italy,Lazio,6698333
 Lavinio,Italy,Lazio,7302105
@@ -19162,13 +19184,40 @@ San Donato,Italy,Piedmont,11288647
 Parella,Italy,Piedmont,11288649
 Madonna di Campagna,Italy,Piedmont,11288652
 Lucento,Italy,Piedmont,11288653
+Vallette,Italy,Piedmont,11288654
 Barriera di Milano,Italy,Piedmont,11288655
 Aurora,Italy,Piedmont,11288660
 San Salvario,Italy,Piedmont,11288662
 Mirafiori Nord,Italy,Piedmont,11288668
 Filadelfia,Italy,Piedmont,11288669
 Brera,Italy,Lombardy,11838094
+Parco Lambro - Cimiano,Italy,Lombardy,12022788
+Gallaratese,Italy,Lombardy,12022789
+Giambellino,Italy,Lombardy,12022790
+Bande Nere,Italy,Lombardy,12022792
+Padova,Italy,Lombardy,12022801
 Adriano,Italy,Lombardy,12022803
+Umbria - Molise,Italy,Lombardy,12022806
+Corsica,Italy,Lombardy,12022808
+Selinunte,Italy,Lombardy,12022810
+Stadera,Italy,Lombardy,12022813
+Tortona,Italy,Lombardy,12022814
+Duomo,Italy,Lombardy,12022815
+Magenta - S. Vittore,Italy,Lombardy,12022817
+Lodi - Corvetto,Italy,Lombardy,12022819
+Washington,Italy,Lombardy,12022820
+Navigli,Italy,Lombardy,12022823
+Dergano,Italy,Lombardy,12022827
+Buenos Aires - Venezia,Italy,Lombardy,12022829
+Pagano,Italy,Lombardy,12022834
+Sarpi,Italy,Lombardy,12022836
+Centrale,Italy,Lombardy,12022837
+Loreto,Italy,Lombardy,12022838
+Isola,Italy,Lombardy,12022841
+De Angeli - Monte Rosa,Italy,Lombardy,12022842
+Forze Armate,Italy,Lombardy,12022843
+Ticinese,Italy,Lombardy,12022845
+Porta Romana,Italy,Lombardy,12022848
 Chinatown,Italy,Lombardy,12022944
 Barriera di Lanzo,Italy,Piedmont,12022992
 Città Giardino,Italy,Piedmont,12023019
@@ -21073,7 +21122,7 @@ Konayev,Kazakhstan,Almaty Region,1519948
 Petropavl,Kazakhstan,North Kazakhstan,1520172
 Pavlodar,Kazakhstan,Pavlodar Region,1520240
 Zharkent,Kazakhstan,Zhetysu Region,1520253
-Ust-Kamenogorsk,Kazakhstan,East Kazakhstan,1520316
+Öskemen,Kazakhstan,East Kazakhstan,1520316
 Satpayev,Kazakhstan,Ulytau Region,1520692
 Sarykemer,Kazakhstan,Zhambyl,1520947
 Merke,Kazakhstan,Zhambyl,1520969
@@ -21084,6 +21133,7 @@ Baikonur,Kazakhstan,Baikonur,1521368
 Ridder,Kazakhstan,East Kazakhstan,1521370
 Lenger,Kazakhstan,Turkistan,1521379
 Kokshetau,Kazakhstan,Aqmola,1522203
+Karabulak,Kazakhstan,Zhetysu Region,1522738
 Kentau,Kazakhstan,Turkistan,1522751
 Esik,Kazakhstan,Almaty Region,1523741
 Kalbatau,Kazakhstan,Abai Region,1524245
@@ -23892,6 +23942,7 @@ Rotorua,New Zealand,Bay of Plenty,6241325
 Blenheim,New Zealand,Marlborough,6243926
 Upper Hutt,New Zealand,Wellington Region,6244895
 Hamilton East,New Zealand,Waikato Region,6249340
+Ţāqah,Oman,Dhofar,286188
 Sur,Oman,Southeastern Governorate,286245
 Sohar,Oman,Al Batinah North,286282
 Sufālat Samā’il,Oman,Ad Dakhiliyah,286293
@@ -24927,7 +24978,7 @@ Dera Ghazi Khan,Pakistan,Punjab,1180289
 Dera Bugti,Pakistan,Balochistan,1180295
 Daur,Pakistan,Sindh,1180374
 Daud Khel,Pakistan,Punjab,1180419
-Daska Kalan,Pakistan,Punjab,1180436
+Daska,Pakistan,Punjab,1180436
 Darya Khan,Pakistan,Punjab,1180454
 Dajal,Pakistan,Punjab,1180752
 Dadu,Pakistan,Sindh,1180809
@@ -24980,6 +25031,7 @@ Akora Khattak,Pakistan,Khyber Pakhtunkhwa,1184752
 Ahmadpur East,Pakistan,Punjab,1184845
 Abbottabad,Pakistan,Khyber Pakhtunkhwa,1185056
 Bahawalnagar,Pakistan,Punjab,1332083
+Talagang,Pakistan,Punjab,1335232
 Kamra,Pakistan,Punjab,1340665
 Nowshera Cantonment,Pakistan,Khyber Pakhtunkhwa,1341204
 Pakistan Employees Cooperative Housing Society,Pakistan,Sindh,1346926
@@ -25006,6 +25058,7 @@ Chaksawari,Pakistan,Azad Kashmir,11467709
 Alahabad,Pakistan,Punjab,11535259
 Wah Cantt,Pakistan,Punjab,11785389
 Hub,Pakistan,Balochistan,12524485
+Kabal,Pakistan,Khyber Pakhtunkhwa,13732115
 Żyrardów,Poland,Mazovia,752967
 Żoliborz,Poland,Mazovia,753142
 Zielonka,Poland,Mazovia,753276
@@ -27711,6 +27764,7 @@ Bāniyās,Syrian Arab Republic,Tartus,171830
 Babīlā,Syrian Arab Republic,Rif-dimashq,171998
 Az Zabadānī,Syrian Arab Republic,Rif-dimashq,172059
 I‘zāz,Syrian Arab Republic,Aleppo,172082
+‘Ayn al Kurūm,Syrian Arab Republic,Hama,172198
 ‘Ayn al ‘Arab,Syrian Arab Republic,Aleppo,172256
 At Tall,Syrian Arab Republic,Rif-dimashq,172349
 Al-Tabqa,Syrian Arab Republic,Raqqa,172374
@@ -28197,6 +28251,7 @@ Ashgabat,Turkmenistan,Ashgabat,162183
 Yylanly,Turkmenistan,Dasoguz,601432
 Gubadag,Turkmenistan,Dasoguz,601460
 Görogly,Turkmenistan,Dasoguz,601475
+Saparmyrat Türkmenbaşy,Turkmenistan,Dasoguz,601532
 Oýrat,Turkmenistan,Dasoguz,601534
 Türkmenbaşy,Turkmenistan,Balkan,601594
 Köneürgenç,Turkmenistan,Dasoguz,601608
@@ -28205,13 +28260,14 @@ Daşoguz,Turkmenistan,Dasoguz,601734
 Yolöten,Turkmenistan,Mary,1218021
 Türkmengala,Turkmenistan,Mary,1218195
 Tejen,Turkmenistan,Ahal,1218239
-Seydi,Turkmenistan,Mary,1218420
+Seýdi,Turkmenistan,Lebap,1218420
 Saýat,Turkmenistan,Lebap,1218436
 Sarahs,Turkmenistan,Ahal,1218456
 Mary,Turkmenistan,Mary,1218667
 Halaç,Turkmenistan,Lebap,1218987
 Kerki,Turkmenistan,Lebap,1219002
 Magdanly,Turkmenistan,Lebap,1219392
+Dänew,Turkmenistan,Lebap,1219525
 Çaşgyn,Turkmenistan,Mary,1219638
 Türkmenabat,Turkmenistan,Lebap,1219649
 Bayramaly,Turkmenistan,Mary,1219762
@@ -28361,7 +28417,7 @@ Yahyalı,Türkiye,Kayseri,297917
 Viranşehir,Türkiye,Sanliurfa,298033
 Varto,Türkiye,Mus,298088
 Van,Türkiye,Van,298117
-Cimin,Türkiye,Erzincan,298230
+Uzumlu,Türkiye,Erzincan,298230
 Uşak,Türkiye,Usak,298299
 Urla,Türkiye,Izmir Province,298316
 Ürgüp,Türkiye,Nevsehir Province,298326
@@ -28658,7 +28714,7 @@ Kırklareli,Türkiye,Kirklareli,743166
 Kestel,Türkiye,Bursa Province,743404
 Keşan,Türkiye,Edirne,743439
 Kelkit,Türkiye,Guemueshane Province,743537
-Kazan,Türkiye,Ankara,743615
+Kahramankazan,Türkiye,Ankara,743615
 Kaynaşlı,Türkiye,Duzce,743624
 Kavaklı,Türkiye,Istanbul,743818
 Kastamonu,Türkiye,Kastamonu,743882
@@ -29095,7 +29151,6 @@ Mwandege,"Tanzania, United Republic of",Pwani,13132460
 Mwanhuzi,"Tanzania, United Republic of",Simiyu,13132461
 Ruaha,"Tanzania, United Republic of",Morogoro,13132462
 Lebedyn,Ukraine,Sumy,613273
-Druzhkivka,Ukraine,Donetsk,616743
 Zvenyhorodka,Ukraine,Cherkasy,686803
 Zuhres,Ukraine,Donetsk,686818
 Zolotonosha,Ukraine,Cherkasy,686875
@@ -29168,6 +29223,7 @@ Simferopol,Ukraine,Crimea,693805
 Sykhiv,Ukraine,Lviv,693821
 Shpola,Ukraine,Cherkasy,693920
 Shostka,Ukraine,Sumy,693942
+Damanskyi,Ukraine,Dnipropetrovsk,694156
 Shepetivka,Ukraine,Khmelnytskyi,694216
 Shakhtarsk,Ukraine,Donetsk,694382
 Sevastopol,Ukraine,Sevastopol City,694423
@@ -29396,7 +29452,6 @@ Holosiyiv,Ukraine,Kyiv City,13535744
 Pechersk,Ukraine,Kyiv City,13535745
 Svyatoshyn,Ukraine,Kyiv City,13535747
 Rakivka,Ukraine,Poltava,13545883
-Nahirna Chastyna,Ukraine,Poltava,13545885
 Dniprovskyi,Ukraine,Kyiv City,13546518
 Desna,Ukraine,Kyiv City,13546519
 Solomyanka,Ukraine,Kyiv City,13546520
@@ -29417,7 +29472,6 @@ Podil,Ukraine,Poltava,13561777
 Kyivskyi,Ukraine,Poltava,13561778
 Shevchenko,Ukraine,Poltava,13561779
 Rayon KhTZ,Ukraine,Kharkiv,13561808
-Pravyi Bereh,Ukraine,Donetsk,13580034
 Nyvky,Ukraine,Kyiv City,13580041
 Pozniaky,Ukraine,Kyiv City,13580094
 Darnytsya,Ukraine,Kyiv City,13580095
@@ -29986,6 +30040,7 @@ Kingsland,United States,Georgia,4204007
 LaGrange,United States,Georgia,4204230
 Lawrenceville,United States,Georgia,4205196
 Lithia Springs,United States,Georgia,4205885
+Lost Mountain,United States,Georgia,4206830
 Mableton,United States,Georgia,4207226
 Macon,United States,Georgia,4207400
 Marietta,United States,Georgia,4207783
@@ -31965,6 +32020,7 @@ Upper Saint Clair,United States,Pennsylvania,5216895
 Wayne,United States,Pennsylvania,5218270
 West Mifflin,United States,Pennsylvania,5218802
 West Oak Lane,United States,Pennsylvania,5218829
+Wexford,United States,Pennsylvania,5219062
 Whitehall Township,United States,Pennsylvania,5219287
 Wilkes-Barre,United States,Pennsylvania,5219488
 Wilkinsburg,United States,Pennsylvania,5219501
@@ -32917,9 +32973,12 @@ West Falls Church,United States,Virginia,7258780
 Lanham-Seabrook,United States,Maryland,7258832
 Lutherville-Timonium,United States,Maryland,7258897
 Setauket-East Setauket,United States,New York,7258965
+Springfield,United States,New Jersey,7259028
+Springfield,United States,Pennsylvania,7259029
 St. Charles,United States,Maryland,7259034
 Suitland-Silver Hill,United States,Maryland,7259061
 Fort Leonard Wood,United States,Missouri,7259265
+Redford DUPLICATE OF https://www.geonames.org/5006917/redford.html,United States,Michigan,7259466
 Saginaw Township North,United States,Michigan,7259480
 West Bloomfield Township,United States,Michigan,7259621
 East Lake-Orient Park,United States,Florida,7259705
@@ -33840,6 +33899,7 @@ Scottburgh,South Africa,KwaZulu-Natal,956878
 Schweizer-Reneke,South Africa,North West,956907
 Schoemansdal,South Africa,Mpumalanga,957178
 Sasolburg,South Africa,Free State,957487
+Sandton,South Africa,Gauteng,957654
 Sabie,South Africa,Mpumalanga,958441
 Rustenburg,South Africa,North West,958724
 Riversdale,South Africa,Western Cape,961152
