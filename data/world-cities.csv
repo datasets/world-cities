@@ -4498,6 +4498,7 @@ South Surrey,Canada,British Columbia,6152674
 Spruce Grove,Canada,Alberta,6154383
 Squamish,Canada,British Columbia,6154636
 St. Albert,Canada,Alberta,6155033
+St. Boniface,Canada,Manitoba,6155708
 St. Catharines,Canada,Ontario,6155721
 Steeles,Canada,Ontario,6155938
 Steinbach,Canada,Manitoba,6156102
@@ -4525,6 +4526,7 @@ Thunder Bay,Canada,Ontario,6166142
 Tillsonburg,Canada,Ontario,6166580
 Timmins,Canada,Ontario,6166739
 Toronto,Canada,Ontario,6167865
+Transcona,Canada,Manitoba,6168420
 Trois-Rivières,Canada,Quebec,6169141
 Tsawwassen,Canada,British Columbia,6169661
 Tuscany,Canada,Alberta,6170682
@@ -4740,6 +4742,13 @@ Central St. John's,Canada,Newfoundland and Labrador,13731650
 West End,Canada,Newfoundland and Labrador,13731665
 East End,Canada,Newfoundland and Labrador,13731675
 Assiniboine South,Canada,Manitoba,13731807
+Seven Oaks,Canada,Manitoba,13733220
+Inkster,Canada,Manitoba,13733221
+Point Douglas,Canada,Manitoba,13733222
+River East,Canada,Manitoba,13733223
+St. Vital,Canada,Manitoba,13733224
+River Heights,Canada,Manitoba,13733225
+Downtown Winnipeg,Canada,Manitoba,13733226
 West Island,Cocos (Keeling) Islands,,7304591
 Yangambi,"Congo, The Democratic Republic of the",Tshopo,203717
 Watsa,"Congo, The Democratic Republic of the",Haut-Uele,204283
@@ -5521,7 +5530,7 @@ Burqin,China,Xinjiang,1529574
 Bohu,China,Xinjiang,1529584
 Beitun,China,Xinjiang,1529594
 Baijiantan,China,Xinjiang,1529626
-Aral,China,Xinjiang,1529641
+Ālā'ĕr,China,Xinjiang,1529641
 Jinshanlu,China,Xinjiang,1529651
 Aqsu,China,Xinjiang,1529660
 Oymak,China,Xinjiang,1538338
@@ -18061,6 +18070,7 @@ Bayjī,Iraq,Salah ad Din,97783
 Batifa,Iraq,Duhok,97825
 Baqubah,Iraq,Diyala,97990
 Baynjiwayn,Iraq,Sulaymaniyah,98012
+Baladrūz,Iraq,Diyala,98109
 Balad,Iraq,Salah ad Din,98112
 Baḥarkah,Iraq,Erbil,98156
 Baghdad,Iraq,Baghdad,98182
@@ -24909,6 +24919,7 @@ Jhawarian,Pakistan,Punjab,1175870
 Jhang Sadr,Pakistan,Punjab,1175892
 Jauharabad,Pakistan,Punjab,1176022
 Jatoi Shimali,Pakistan,Punjab,1176035
+Jattial,Pakistan,Punjab,1176047
 Jaranwala,Pakistan,Punjab,1176106
 Jand,Pakistan,Punjab,1176218
 Jamrud,Pakistan,Khyber Pakhtunkhwa,1176233
@@ -28783,6 +28794,7 @@ Bolu,Türkiye,Bolu,750516
 Bilecik,Türkiye,Bilecik,750598
 Biga,Türkiye,Canakkale,750605
 Beypazarı,Türkiye,Ankara,750637
+Beykoz,Türkiye,Istanbul,750662
 Beşikdüzü,Türkiye,Trabzon,750735
 Bayburt,Türkiye,Bayburt Province,750938
 Bartın,Türkiye,Bartin,751057
@@ -33475,7 +33487,6 @@ Yên Bái,Viet Nam,Lao Cai,1560349
 Xuân Mai,Viet Nam,Hanoi,1560551
 Xuân Lộc,Viet Nam,Dong Nai,1560565
 Xóm Mỹ Xuân,Viet Nam,Ho Chi Minh City (HCMC),1561210
-Xóm Cái Nước,Viet Nam,An Giang,1561907
 Cái Đôi Vàm,Viet Nam,Ca Mau,1561914
 Trảng Bom,Viet Nam,Dong Nai,1562176
 Xã Long Hải,Viet Nam,Ho Chi Minh City (HCMC),1562278
@@ -33784,6 +33795,7 @@ Phúc Lợi,Viet Nam,Hanoi,13680021
 Phú Thương,Viet Nam,Hanoi,13680022
 Tương Mai,Viet Nam,Hanoi,13680023
 Port-Vila,Vanuatu,Shefa,2135171
+Luganville,Vanuatu,Sanma,2136150
 Mata-Utu,Wallis and Futuna,Uvea,4034821
 Apia,Samoa,Tuamasaga,4035413
 Zvečan,Kosovo,Mitrovica,783770
