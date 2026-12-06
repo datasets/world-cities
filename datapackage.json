@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
   "name": "world-cities",
   "title": "Major cities of the world",
   "description": "List of the world's major cities: cities with more than 15,000 inhabitants, plus capitals and seats of government of any size. From GeoNames.",
