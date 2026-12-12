@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "world-cities",
   "title": "Major cities of the world",
-  "description": "List of the world's major cities: cities with more than 15,000 inhabitants, plus capitals and seats of government of any size. From GeoNames.",
+  "description": "India has about 3,800 towns and cities of more than 15,000 people, more than any other country, with the US close behind at 3,400. About 34,000 cities in 244 countries and territories, plus every capital, with country, region and GeoNames id.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/world-cities.git"
@@ -114,5 +118,85 @@
     "global-country-region-reference-data",
     "logistics",
     "worldwide-postal-code-database"
+  ],
+  "views": [
+    {
+      "name": "cities-by-country",
+      "title": "India has more cities of 15,000 people or more than any other country",
+      "description": "Towns and cities with more than 15,000 inhabitants, plus capitals, by country. Top eight countries.",
+      "resources": [
+        "world-cities"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 280,
+        "transform": [
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "cities"
+              }
+            ],
+            "groupby": [
+              "country"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "cities",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 8"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "country",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null,
+              "labelLimit": 200
+            }
+          },
+          "x": {
+            "field": "cities",
+            "type": "quantitative",
+            "axis": {
+              "title": "Cities"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "country",
+              "type": "nominal",
+              "title": "Country"
+            },
+            {
+              "field": "cities",
+              "type": "quantitative",
+              "title": "Cities",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
   ]
 }
