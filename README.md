@@ -16,16 +16,19 @@ Column definitions and types are in `datapackage.json`.
 | `country` | Country name. These are the ISO 3166-1 official short names, for example `Russian Federation`, `Viet Nam`, `Bolivia, Plurinational State of`. `Kosovo` is added by the script |
 | `subcountry` | Name of the first-level region of the country, in ASCII, for example `North Rhine-Westphalia`. This is a state in the United States, and the major administrative area in other countries. See `admin1` on the [GeoNames website][geonames] |
 | `geonameid` | GeoNames id of the city. This is the primary key |
+| `wikidata` | Wikidata item for the city, for example `Q84` for London; empty where no Wikidata item records the city's GeoNames id |
 
 ### Known limitations
 
 * `subcountry` is empty for cities that have no first-level region in GeoNames. This includes cities that are a whole state, such as Singapore and Vatican City. It is empty, not `N/A`. By default pandas reads an empty cell as missing (`NaN`). To keep empty strings instead: `pd.read_csv("data/world-cities.csv", keep_default_na=False)`.
 * The name of a city is not unique within a country and subcountry. Some combinations of `country`, `subcountry` and `name` appear more than once. Use `geonameid` to identify a city.
 * `country` uses the ISO names, which are not always the everyday names. For example Vatican City is `Holy See (Vatican City State)`.
+* `wikidata` is filled for about 80% of cities. It comes from matching `geonameid` against the GeoNames ID that Wikidata items record (property P1566). Where no Wikidata item records that exact ID, the cell is empty, even for some large cities: Wikidata gives São Paulo a different GeoNames ID from the one GeoNames uses for the city. Matching is weakest for Viet Nam (about 40%), Thailand, Malaysia and Canada (about 60%). Where several items record the same ID, the one with the most Wikipedia articles is used, and a few items match two GeoNames entries for the same place (about 20 cases, such as two entries for Köpenick in Berlin).
 
 ## Data sources
 
 * [GeoNames][geonames]: a list of worldwide place names. This repository uses two of its files, [cities15000.zip][cities] (the cities) and [admin1CodesASCII.txt][admin1] (the names of the first-level regions). Licence: [Creative Commons Attribution 4.0 International][cc-by] (see [License](#license)).
+* [Wikidata][wikidata]: the `wikidata` column, looked up through the [QLever][qlever] copy of Wikidata (falling back to the Wikidata Query Service). Licence: CC0. The matches are cached in `archive/wikidata-geonames.csv`, so each monthly run only looks up cities not yet matched.
 * [pycountry][pycountry]: a Python package that gives the ISO 3166-1 country names. It includes the data of the Debian [iso-codes][isocodes] project. Licence: LGPL-2.1 (see [License](#license)).
 
 Changes made to the source data: from `cities15000.txt` the script keeps only the name, the GeoNames id, the country and the first-level region. The country code is replaced by the country name from pycountry. The first-level region code is replaced by the region's ASCII name from `admin1CodesASCII.txt`. All other columns (coordinates, population, alternate names, time zone and so on) are removed. The name `Kosovo` is added by the script for the GeoNames code `XK`, which pycountry does not know.
@@ -37,6 +40,8 @@ Not endorsed by, or affiliated with, GeoNames, pycountry or the iso-codes projec
 [admin1]: https://download.geonames.org/export/dump/admin1CodesASCII.txt
 [cc-by]: https://creativecommons.org/licenses/by/4.0/
 [pycountry]: https://github.com/pycountry/pycountry
+[wikidata]: https://www.wikidata.org/
+[qlever]: https://qlever.dev/wikidata
 [isocodes]: https://salsa.debian.org/iso-codes-team/iso-codes
 
 ## Preparation
@@ -49,11 +54,12 @@ The script needs Python 3.12 and the packages in `scripts/requirements.txt` (req
 ```
 pip install -r scripts/requirements.txt
 python scripts/process.py
+python scripts/wikidata.py
 ```
 
-The script downloads the two GeoNames files and writes `data/world-cities.csv`.
+The first script downloads the two GeoNames files and writes `data/world-cities.csv`; the second adds the `wikidata` column.
 
-A GitHub workflow rebuilds the data on the 1st of every month (at 00:00 UTC) and on every push to `main`. It validates `datapackage.json` with [Frictionless](https://framework.frictionlessdata.io/) and commits `data/world-cities.csv` if it changed.
+A GitHub workflow rebuilds the data on the 1st of every month (at 00:00 UTC) and on every push to `main`. It validates `datapackage.json` with [Frictionless](https://framework.frictionlessdata.io/) and commits `data/world-cities.csv` and the Wikidata cache if they changed.
 
 ## License
 
