@@ -1243,6 +1243,7 @@ Taluker Char Doani,Bangladesh,Khulna Division,7475889,
 Natona,Bangladesh,Barisal Division,7476237,
 Puthia,Bangladesh,Rajshahi Division,7483743,
 Natore,Bangladesh,Rajshahi Division,7483813,Q4314187
+Setabganj,Bangladesh,Rangpur Division,7487895,
 Srimangal,Bangladesh,Sylhet Division,7646709,
 Patuakhali,Bangladesh,Barisal Division,7646711,
 Dhanmondi,Bangladesh,Dhaka Division,7683974,
@@ -1251,6 +1252,7 @@ Azimpur,Bangladesh,Dhaka Division,7701354,Q4832613
 Demra,Bangladesh,Dhaka Division,7733115,
 Paotana Hat,Bangladesh,Rangpur Division,7926419,
 Karnaphuli,Bangladesh,Chittagong,8299875,
+Srīpur,Bangladesh,Dhaka Division,8430420,
 Bhanga,Bangladesh,Dhaka Division,8740356,
 Kaliakair,Bangladesh,Dhaka Division,9171969,
 Paltan,Bangladesh,Dhaka Division,9827976,Q7128762
@@ -4866,6 +4868,7 @@ Hyosha,"Congo, The Democratic Republic of the",North Kivu,8329635,
 Mwene,"Congo, The Democratic Republic of the",Lualaba,8461573,
 Kituku,"Congo, The Democratic Republic of the",Tanganyika,9946557,
 Mangina,"Congo, The Democratic Republic of the",North Kivu,11905965,
+Matari (Kwango),"Congo, The Democratic Republic of the",Kwango,13733503,
 Zemio,Central African Republic,Haut-Mbomou,235826,Q1771417
 Ndélé,Central African Republic,Bamingui-Bangoran,237379,Q612713
 Ippy,Central African Republic,Ouaka,238566,Q2428110
@@ -9404,7 +9407,7 @@ Hellerup,Denmark,Capital Region,2620516,Q1544563
 Hedensted,Denmark,Central Jutland,2620583,Q3500912
 Hedehusene,Denmark,Capital Region,2620587,Q2248624
 Haderslev,Denmark,South Denmark,2620964,Q29868
-Greve,Denmark,Zealand,2621215,Q2040808
+Greve Strand,Denmark,Zealand,2621215,Q2040808
 Glostrup,Denmark,Capital Region,2621356,Q3226599
 Frederikssund,Denmark,Capital Region,2621912,Q3223801
 Frederikshavn,Denmark,North Denmark,2621927,Q27452
@@ -12757,8 +12760,11 @@ East Barnet,United Kingdom,England,12048142,
 Perry Vale,United Kingdom,England,12048177,
 Furzedown,United Kingdom,England,12048252,
 Queenstown,United Kingdom,England,12048257,
+Valence,United Kingdom,England,12048287,
 Seven Sisters,United Kingdom,England,12048325,Q2639390
 Tottenham Hale,United Kingdom,England,12048327,Q3996004
+Mayesbrook,United Kingdom,England,12048347,
+Parsloes,United Kingdom,England,12048362,
 Latchmere,United Kingdom,England,12048372,
 Washwood Heath,United Kingdom,England,12076699,Q7972639
 Nigg,United Kingdom,Scotland,13269454,
@@ -14049,6 +14055,7 @@ Atambua,Indonesia,East Nusa Tenggara,1651103,Q753347
 Astanajapura,Indonesia,West Java,1651112,Q25016302
 Arjawinangun,Indonesia,West Java,1651226,Q25016835
 Amuntai,Indonesia,South Kalimantan,1651461,Q4064550
+Ampana,Indonesia,Central Sulawesi,1651489,
 Ambon,Indonesia,Maluku,1651531,Q18970
 Ambarawa,Indonesia,Central Java,1651555,Q25135266
 Amahai,Indonesia,Maluku,1651591,Q4195252
@@ -22075,13 +22082,13 @@ Guerou,Mauritania,Assaba,12718653,
 Mbera,Mauritania,Hodh Ech Chargi,12718654,Q113014996
 Plymouth,Montserrat,Saint Anthony,3578069,Q30990
 Brades,Montserrat,Saint Peter,7266440,Q31006
-Żabbar,Malta,Haz-Zabbar,2562266,Q20923006
-Valletta,Malta,Valletta,2562305,Q20924973
-Sliema,Malta,Tas-Sliema,2562501,Q20922948
-San Pawl il-Baħar,Malta,Saint Paul's Bay,2562541,Q54556713
-Qormi,Malta,Qormi,2562629,Q20924992
-Mosta,Malta,Il-Mosta,2562704,Q20924999
-Birkirkara,Malta,Birkirkara,2563191,Q31503499
+Żabbar,Malta,,2562266,Q20923006
+Valletta,Malta,,2562305,Q20924973
+Sliema,Malta,,2562501,Q20922948
+San Pawl il-Baħar,Malta,,2562541,Q54556713
+Qormi,Malta,,2562629,Q20924992
+Mosta,Malta,,2562704,Q20924999
+Birkirkara,Malta,,2563191,Q31503499
 Vacoas,Mauritius,Plaines Wilhems,933945,Q27759738
 Triolet,Mauritius,Pamplemousses,933959,Q641130
 Saint Pierre,Mauritius,Moka,934032,Q1154985
@@ -23417,6 +23424,7 @@ Hadejia,Nigeria,Jigawa State,2339631,Q5637733
 Gwoza,Nigeria,Borno State,2339665,Q49277520
 Gwarzo,Nigeria,Kano State,2339756,Q49277518
 Gwaram,Nigeria,Jigawa State,2339786,Q49277517
+Gwagwalada,Nigeria,FCT,2339863,Q2285343
 Gwadabawa,Nigeria,Sokoto,2339892,Q5623224
 Gusau,Nigeria,Zamfara State,2339937,
 Gummi,Nigeria,Zamfara State,2340086,Q49277512
@@ -24682,6 +24690,7 @@ Agoo,Philippines,Ilocos,1731959,
 Aglipay,Philippines,Cagayan Valley,1732040,
 Abuyog,Philippines,Eastern Visayas,1732312,Q212877
 Abucay,Philippines,Central Luzon,1732354,Q54455
+San Juan,Philippines,Calabarzon,1906904,
 Bagong Pagasa,Philippines,National Capital Region,1966336,Q31475562
 Malingao,Philippines,Soccsksargen,1978681,Q31812179
 Jose Rizal,Philippines,Mimaropa,7083355,
@@ -24689,6 +24698,7 @@ Commonwealth,Philippines,National Capital Region,7090983,
 Bagong Silangan,Philippines,National Capital Region,7090987,Q4842071
 Pasig City,Philippines,National Capital Region,7290466,Q1624
 Poblacion,Philippines,National Capital Region,7391141,
+General Mariano Alvarez,Philippines,Calabarzon,7405396,Q62638
 Tabuk,Philippines,Cordillera,8031389,
 Pandan,Philippines,Western Visayas,8299649,
 Ayala Alabang,Philippines,National Capital Region,8335226,
@@ -24719,6 +24729,7 @@ Usta Muhammad,Pakistan,Balochistan,1162868,Q2580372
 Umarkot,Pakistan,Sindh,1162959,Q49278373
 Ubauro,Pakistan,Sindh,1163021,Q7876431
 Turbat,Pakistan,Balochistan,1163054,Q2977093
+Tump,Pakistan,Balochistan,1163071,
 Tordher,Pakistan,Khyber Pakhtunkhwa,1163198,Q4461073
 Topi,Pakistan,Khyber Pakhtunkhwa,1163224,Q4460662
 Toba Tek Singh,Pakistan,Punjab,1163272,Q2659599
@@ -24768,6 +24779,7 @@ Sarai Naurang,Pakistan,Khyber Pakhtunkhwa,1166066,Q33481912
 Sarai Alamgir,Pakistan,Punjab,1166073,Q3243456
 Sangla Hill,Pakistan,Punjab,1166146,Q99735485
 Sanghar,Pakistan,Sindh,1166164,Q3472203
+Samungli,Pakistan,Balochistan,1166231,
 Sambrial,Pakistan,Punjab,1166265,Q3246527
 Sakrand,Pakistan,Sindh,1166381,Q3696284
 Sahiwal,Pakistan,Punjab,1166547,Q7399661
@@ -24789,6 +24801,7 @@ Qubo Saeed Khan,Pakistan,Sindh,1167534,Q25653129
 Kambar,Pakistan,Sindh,1167622,Q921577
 Qadirpur Ran,Pakistan,Punjab,1167648,Q7265783
 Qabula,Pakistan,Punjab,1167669,Q6787974
+Pishukan,Pakistan,Balochistan,1167809,
 Pishin,Pakistan,Balochistan,1167821,Q2449537
 Pir Mahal,Pakistan,Punjab,1167873,Q33474377
 Pindi Gheb,Pakistan,Punjab,1168015,Q33472694
@@ -24807,11 +24820,13 @@ Pad Idan,Pakistan,Sindh,1168652,Q15618850
 Pabbi,Pakistan,Khyber Pakhtunkhwa,1168680,Q3045006
 Okara,Pakistan,Punjab,1168718,Q968211
 Nushki,Pakistan,Balochistan,1168749,Q2977118
+Nurar,Pakistan,Khyber Pakhtunkhwa,1168825,Q7070062
 Nok Kundi,Pakistan,Balochistan,1168889,Q4327118
 New Mirpur City,Pakistan,Azad Kashmir,1169027,Q2579925
 Nawabshah,Pakistan,Sindh,1169116,Q1017637
 Naushahro Firoz,Pakistan,Sindh,1169143,Q49277940
 Naushahra Virkan,Pakistan,Punjab,1169145,Q33465921
+Nohsar,Pakistan,Balochistan,1169182,
 Naudero,Pakistan,Sindh,1169187,Q3695612
 Nasirabad,Pakistan,Sindh,1169254,Q33465815
 Narowal,Pakistan,Punjab,1169278,Q2977081
@@ -24867,6 +24882,7 @@ Kunri,Pakistan,Sindh,1172657,Q35705305
 Kunjah,Pakistan,Punjab,1172663,Q6444811
 Kundian,Pakistan,Punjab,1172682,Q951628
 Kulachi,Pakistan,Khyber Pakhtunkhwa,1172779,Q6442723
+Kuchlagh,Pakistan,Balochistan,1172826,
 Kot Samaba,Pakistan,Punjab,1172888,Q35700709
 Kotri,Pakistan,Sindh,1172904,Q2657702
 Kot Radha Kishan,Pakistan,Punjab,1172915,Q3321421
@@ -24894,6 +24910,7 @@ Khairpur Nathan Shah,Pakistan,Sindh,1174344,Q28105395
 Khairpur Tamewah,Pakistan,Punjab,1174355,Q15272287
 Khairpur,Pakistan,Sindh,1174357,Q35695062
 Garhi Khairo,Pakistan,Sindh,1174376,Q65418940
+Katir,Pakistan,Balochistan,1174572,
 Kasur,Pakistan,Punjab,1174625,Q989283
 Kashmor,Pakistan,Sindh,1174653,Q2625917
 Karor,Pakistan,Punjab,1174720,Q49356198
@@ -24977,6 +24994,7 @@ Faqirwali,Pakistan,Punjab,1179377,Q5434470
 Faisalabad,Pakistan,Punjab,1179400,Q173985
 Eminabad,Pakistan,Punjab,1179406,Q5372475
 Dursh Khela,Pakistan,Khyber Pakhtunkhwa,1179423,
+Dureji,Pakistan,Balochistan,1179439,Q5316345
 Dunyapur,Pakistan,Punjab,1179450,Q47541884
 Dunga Bunga,Pakistan,Punjab,1179463,Q1985683
 Dullewala,Pakistan,Punjab,1179496,Q3694406
@@ -25050,6 +25068,7 @@ Bahawalnagar,Pakistan,Punjab,1332083,Q49345182
 Talagang,Pakistan,Punjab,1335232,
 Kamra,Pakistan,Punjab,1340665,Q2657696
 Nowshera Cantonment,Pakistan,Khyber Pakhtunkhwa,1341204,Q7066930
+Sakran,Pakistan,Balochistan,1344320,
 Pakistan Employees Cooperative Housing Society,Pakistan,Sindh,1346926,
 Ahmadpur Sial,Pakistan,Punjab,1356491,Q49344008
 New Badah,Pakistan,Sindh,1357699,Q33466336
@@ -28288,6 +28307,7 @@ Dänew,Turkmenistan,Lebap,1219525,Q5320159
 Çaşgyn,Turkmenistan,Mary,1219638,Q17070452
 Türkmenabat,Turkmenistan,Lebap,1219649,Q487684
 Bayramaly,Turkmenistan,Mary,1219762,Q812715
+Şabat,Turkmenistan,,1514745,Q13638193
 Gazojak,Turkmenistan,Lebap,1514792,Q4131635
 Zaouiet Sousse,Tunisia,Sousse Governorate,2463941,Q3574797
 Zaghouan,Tunisia,Zaghouan Governorate,2464041,Q12912434
@@ -33684,6 +33704,7 @@ Buôn Ma Thuột,Viet Nam,Dak Lak,1586896,Q33469
 Buôn Hồ,Viet Nam,Dak Lak,1586989,
 Ea Pốc,Viet Nam,Dak Lak,1587026,
 Hoàn Lão,Viet Nam,Quang Tri,1587406,
+Bố Hạ,Viet Nam,Bac Ninh,1587605,
 Bình Thủy,Viet Nam,Can Tho City,1587759,
 Bỉm Sơn,Viet Nam,Thanh Hoa Province,1587919,Q5005755
 Biên Hòa,Viet Nam,Dong Nai,1587923,Q19316
