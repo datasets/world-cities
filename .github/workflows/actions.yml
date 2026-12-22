@@ -18,6 +18,11 @@ on:
   # Allows manual triggering of the workflow
   workflow_dispatch: 
 
+# One run at a time, each from the newest main: two overlapping runs would both commit and the second push be rejected
+concurrency:
+  group: update
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -28,6 +33,8 @@ jobs:
     steps:
     - name: Check out repository
       uses: actions/checkout@v3
+      with:
+        ref: main
 
     - name: Set up Python 3.12
       uses: actions/setup-python@v4
