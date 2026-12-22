@@ -4025,6 +4025,7 @@ Olho d’Água das Cunhãs,Brazil,Maranhao,8430419,
 Teotônio Vilela,Brazil,Alagoas,8437474,
 Mirassol d'Oeste,Brazil,Mato Grosso,8456884,
 Brasilândia de Minas,Brazil,Minas Gerais,8465210,
+Taquara,Brazil,Rio de Janeiro,8534633,
 Santana,Brazil,Sao Paulo,8535094,
 Governador Edison Lobão,Brazil,Maranhao,8543780,
 Brasil Novo,Brazil,Para,8550580,
@@ -7559,7 +7560,7 @@ Huyanghe,China,Xinjiang,13561750,
 Tianducheng,China,Zhejiang,13561768,
 Jinshan,China,Shanghai,13608000,
 Fengxiang,China,Shanghai,13608002,
-Chongming,China,,13608003,
+Chongming,China,Shanghai,13608003,
 Pánlóngchéng Jīngjì Kāifāqū,China,Hubei,13609088,
 Zipaquirá,Colombia,Cundinamarca,3665542,Q23680988
 Zarzal,Colombia,Valle del Cauca Department,3665559,Q23680979
@@ -10268,7 +10269,7 @@ La Carolina,Spain,Andalusia,2516088,Q24013277
 La Algaba,Spain,Andalusia,2516217,Q24014401
 Jumilla,Spain,Murcia,2516255,Q24012547
 Jerez de la Frontera,Spain,Andalusia,2516326,Q24011941
-Javea,Spain,Valencia,2516336,Q23984892
+Javea,Spain,Valencia,2516336,Q851020
 Xàtiva,Spain,Valencia,2516345,Q23984886
 Jaén,Spain,Andalusia,2516395,Q24013256
 Isla Cristina,Spain,Andalusia,2516431,Q24013487
@@ -13613,6 +13614,7 @@ Budaörs,Hungary,Pest County,3054646,Q755691
 Budafok,Hungary,Budapest,3054663,Q525100
 Buda,Hungary,Budapest,3054667,Q193478
 Békásmegyer,Hungary,Budapest,3055234,Q718260
+Balassagyarmat,Hungary,Nograd,3055601,Q789233
 Baja,Hungary,Bacs-Kiskun,3055685,Q203344
 Angyalföld,Hungary,Budapest,3055970,Q716098
 Ajka,Hungary,Veszprem,3056357,Q206872
@@ -13991,7 +13993,7 @@ Cirebon,Indonesia,West Java,1646170,Q10395
 Ciputat,Indonesia,West Java,1646194,Q24982547
 Cimahi,Indonesia,West Java,1646448,Q31544434
 Cileunyi,Indonesia,West Java,1646492,Q24989929
-Cileungsir,Indonesia,West Java,1646494,Q24989928
+Cileungsi,Indonesia,West Java,1646494,Q24989928
 Cilegon,Indonesia,Banten,1646511,Q10124
 Cilacap,Indonesia,Central Java,1646559,Q31174965
 Cikarang,Indonesia,West Java,1646678,Q24989884
@@ -21136,7 +21138,7 @@ Saryaghash,Kazakhstan,Turkistan,1519673,Q630676
 Sarqant,Kazakhstan,Zhetysu Region,1519691,Q1340535
 Saran,Kazakhstan,Karaganda,1519725,Q1703483
 Rudnyy,Kazakhstan,Kostanay,1519843,Q1008853
-Kyzylorda,Kazakhstan,Kyzylorda,1519922,Q491123
+Qyzylorda,Kazakhstan,Kyzylorda,1519922,Q491123
 Kostanay,Kazakhstan,Kostanay,1519928,Q488990
 Karatau,Kazakhstan,Zhambyl,1519938,Q1850973
 Konayev,Kazakhstan,Almaty Region,1519948,Q1816833
@@ -23019,7 +23021,7 @@ Kampung Ayer Molek,Malaysia,Melaka,1771485,Q33450386
 Anak Bukit,Malaysia,Kedah,1771606,
 Jelutong,Malaysia,Penang,1772808,
 Jawi,Malaysia,Penang,1772983,
-Cheras,Malaysia,Selangor,1777077,Q279392
+Cheras,Malaysia,Kuala Lumpur,1777077,Q279392
 Bukit Tengah,Malaysia,Penang,1778252,
 Bukit Tambun,Malaysia,Penang,1778262,Q4986967
 Bukit Rambai,Malaysia,Melaka,1778290,Q33426967
@@ -23291,6 +23293,7 @@ Pindiga,Nigeria,Gombe State,2324857,Q33472716
 Patigi,Nigeria,Kwara State,2324960,Q7144399
 Pankshin,Nigeria,Plateau State,2325060,Q49278037
 Ozubulu,Nigeria,Anambra,2325161,Q15043594
+Ozezebiri,Nigeria,Bayelsa State,2325171,
 Oyo,Nigeria,Oyo State,2325200,Q1023703
 Oyan,Nigeria,Osun State,2325249,Q18359003
 Owo,Nigeria,Ondo State,2325314,Q1788128
@@ -26243,6 +26246,7 @@ Pridonskoy,Russian Federation,Voronezh Oblast,505421,Q1718256
 Povorino,Russian Federation,Voronezh Oblast,505806,Q179495
 Kotlovka,Russian Federation,Moscow,506043,Q1963145
 Annino,Russian Federation,Moscow,506117,Q4066675
+Port-Vladimir,Russian Federation,Murmansk,506182,
 Polyarnyye Zori,Russian Federation,Murmansk,506762,Q182918
 Polyarnyy,Russian Federation,Murmansk,506763,Q182935
 Pokrovskoye-Streshnëvo,Russian Federation,Moscow,507338,Q2367649
@@ -28279,7 +28283,7 @@ Gökdepe,Turkmenistan,Ahal,161950,Q1873660
 Bereket,Turkmenistan,Balkan,161974,Q2578541
 Magtymguly,Turkmenistan,Balkan,161980,Q4139824
 Jebel,Turkmenistan,Balkan,161997,Q106610461
-Abadan,Turkmenistan,Ahal,162099,Q304522
+Büzmeýin,Turkmenistan,Ashgabat,162099,Q304522
 Ahal,Turkmenistan,Ahal,162121,
 Bäherden,Turkmenistan,Ahal,162158,Q2980062
 Ashgabat,Turkmenistan,Ashgabat,162183,Q23438
@@ -28379,6 +28383,7 @@ Fouchana,Tunisia,Ben Arous Governorate,2471055,Q3079830
 Feriana,Tunisia,Kasserine Governorate,2471059,Q606165
 Douz,Tunisia,Kebili Governorate,2471287,Q1009268
 Douar Tindja,Tunisia,Bizerte Governorate,2471475,Q34800806
+Douar Dahmani,Tunisia,Bizerte Governorate,2471575,
 Dar Chabanne,Tunisia,Nabeul Governorate,2471637,Q2478232
 Dahmani,Tunisia,Kef Governorate,2471788,
 Ben Gardane,Tunisia,Medenine Governorate,2472431,Q1143002
@@ -28667,6 +28672,7 @@ Antalya,Türkiye,Antalya,323777,Q6487
 Antakya,Türkiye,Hatay,323779,Q80561
 Ankara,Türkiye,Ankara,323786,Q3640
 Anamur,Türkiye,Mersin,323828,Q485575
+Altınova,Türkiye,Balikesir,323908,Q6920871
 Aliağa,Türkiye,Izmir Province,324106,Q996748
 Alaşehir,Türkiye,Manisa,324172,Q138280
 Alanya,Türkiye,Antalya,324190,Q171810
@@ -28878,6 +28884,7 @@ Yenişehir,Türkiye,Kars Province,13713184,
 Şehitler,Türkiye,Kars Province,13713185,
 Fırat,Türkiye,Agri,13715598,
 Sursuru,Türkiye,Elazig,13731653,
+Kepez,Türkiye,Canakkale,13734021,
 Tunapuna,Trinidad and Tobago,Tunapuna/Piarco,3573576,Q2522343
 Scarborough,Trinidad and Tobago,Tobago,3573703,Q966660
 Sangre Grande,Trinidad and Tobago,Sangre Grande Regional Corporation,3573732,Q2957578
@@ -30770,6 +30777,7 @@ Keller,United States,Texas,4702828,Q26485
 Kerrville,United States,Texas,4703078,Q525007
 Killeen,United States,Texas,4703223,Q128228
 Kingsville,United States,Texas,4703384,Q970495
+Klein,United States,Texas,4703496,Q6420123
 Kyle,United States,Texas,4703811,Q277669
 La Marque,United States,Texas,4704027,Q970625
 La Porte,United States,Texas,4704108,Q970829
@@ -33191,7 +33199,7 @@ Kitob,Uzbekistan,Qashqadaryo,1216787,Q722938
 Kattaqo’rg’on Shahri,Uzbekistan,Samarqand Region,1216982,Q422197
 Koson,Uzbekistan,Qashqadaryo,1217007,Q722982
 Karakul’,Uzbekistan,Bukhara,1217084,Q609840
-Kogon Shahri,Uzbekistan,Bukhara,1217180,Q1658752
+Kogon,Uzbekistan,Bukhara,1217180,Q1658752
 G‘uzor,Uzbekistan,Qashqadaryo,1217262,Q2631365
 Juma Shahri,Uzbekistan,Samarqand Region,1217362,Q892020
 Denov,Uzbekistan,Surxondaryo Region,1217474,Q1189758
