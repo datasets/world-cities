@@ -8362,7 +8362,7 @@ Syke,Germany,Lower Saxony,2824461,Q33500568
 Sundern,Germany,North Rhine-Westphalia,2824655,Q33499550
 Sulzbach-Rosenberg,Germany,Bavaria,2824801,Q33499358
 Sulzbach,Germany,Saarland,2824841,
-Suhl,Germany,Thuringia,2824948,Q49278251
+Suhl,Germany,Thuringia,2824948,Q14891
 Stuttgart,Germany,Baden-Wurttemberg,2825297,
 Stuhr,Germany,Lower Saxony,2825422,Q49290828
 Strausberg,Germany,Brandenburg,2826082,Q92822733
@@ -13537,7 +13537,6 @@ Csongrád,Hungary,Csongrad,721592,Q649214
 Békéscsaba,Hungary,Bekes County,722437,Q178878
 Békés,Hungary,Bekes County,722439,Q740810
 Balmazújváros,Hungary,Hajdu-Bihar,722636,Q789510
-Abony,Hungary,Pest County,723030,Q480421
 Zugló,Hungary,Budapest,3042430,Q228445
 Zalaegerszeg,Hungary,Zala County,3042638,Q60037
 Veszprém,Hungary,Veszprem,3042929,Q146317
@@ -13551,6 +13550,7 @@ Tata,Hungary,Komarom-Esztergom,3044083,Q329768
 Tapolca,Hungary,Veszprem,3044141,Q288413
 Szombathely,Hungary,Vas County,3044310,Q42007
 Szigetszentmiklós,Hungary,Pest County,3044475,Q740853
+Szigethalom,Hungary,Pest County,3044487,Q784229
 Szentendre,Hungary,Pest County,3044681,Q390798
 Szekszárd,Hungary,Tolna County,3044760,Q189761
 Székesfehérvár,Hungary,Fejer,3044774,Q130212
@@ -13563,10 +13563,12 @@ Salgótarján,Hungary,Nograd,3045643,Q189769
 Rákosszentmihály,Hungary,Budapest,3045960,
 Rákospalota,Hungary,Budapest,3045965,Q834878
 Rákoskeresztúr,Hungary,Pest County,3045971,Q288071
+Pomáz,Hungary,Pest County,3046230,Q842923
 Pestlőrinc,Hungary,Budapest,3046433,Q980114
 Pesterzsébet,Hungary,Budapest,3046445,Q851057
 Pest,Hungary,Budapest,3046446,Q210205
 Pécs,Hungary,Baranya,3046526,Q45779
+Pécel,Hungary,Pest County,3046531,Q222964
 Pápa,Hungary,Veszprem,3046686,Q214945
 Paks,Hungary,Tolna County,3046768,Q740800
 Oroszlány,Hungary,Komarom-Esztergom,3046888,Q843028
@@ -13595,6 +13597,7 @@ Jászberény,Hungary,Jasz-Nagykun-Szolnok,3050907,Q281371
 Hatvan,Hungary,Heves County,3051621,Q629849
 Győr,Hungary,Gyor-Moson-Sopron,3052009,Q134494
 Gyöngyös,Hungary,Heves County,3052040,Q209983
+Gyömrő,Hungary,Pest County,3052045,Q854906
 Gyál,Hungary,Pest County,3052101,Q842908
 Gödöllő,Hungary,Pest County,3052236,Q209988
 Göd,Hungary,Pest County,3052241,Q604258
@@ -13611,10 +13614,11 @@ Dabas,Hungary,Pest County,3053836,Q854940
 Cegléd,Hungary,Pest County,3054543,Q214948
 Budapest,Hungary,Budapest,3054643,Q1781
 Budaörs,Hungary,Pest County,3054646,Q755691
+Budakeszi,Hungary,Pest County,3054648,Q842912
 Budafok,Hungary,Budapest,3054663,Q525100
 Buda,Hungary,Budapest,3054667,Q193478
+Biatorbágy,Hungary,Pest County,3055038,Q736635
 Békásmegyer,Hungary,Budapest,3055234,Q718260
-Balassagyarmat,Hungary,Nograd,3055601,Q789233
 Baja,Hungary,Bacs-Kiskun,3055685,Q203344
 Angyalföld,Hungary,Budapest,3055970,Q716098
 Ajka,Hungary,Veszprem,3056357,Q206872
@@ -17007,6 +17011,7 @@ Maheshtala,India,West Bengal,1348843,Q1807947
 Monoharpur,India,West Bengal,1349041,Q1125517
 Badāmibāgh,India,Jammu and Kashmir,1429898,
 Soyībug,India,Jammu and Kashmir,1430991,Q26791999
+Hanjishart,India,Jammu and Kashmir,1431383,Q32304823
 Brāhmanān di Bāri,India,Jammu and Kashmir,1439850,
 Kheri Nāngal,India,Haryana,1442266,
 Jharoda Kalān,India,Delhi,1443367,Q15229557
@@ -18040,6 +18045,7 @@ Kanpur Cantonment,India,Uttar Pradesh,13645699,
 Nani Daman,India,Dadra and Nagar Haveli and Daman and Diu,13665129,
 Cooper's Camp,India,West Bengal,13731844,
 Baeiapur,India,Uttar Pradesh,13732932,
+Hanjishart,India,Jammu and Kashmir,13734198,
 Zaxo,Iraq,Duhok,89570,Q167800
 Umm Qaşr,Iraq,Basra,89824,Q842407
 Ţūz Khūrmātū,Iraq,Salah ad Din,90026,Q1023334
@@ -18712,6 +18718,7 @@ Torremaggiore,Italy,Apulia,3165435,Q30031211
 Torre del Greco,Italy,Campania,3165456,Q30031191
 Torre Annunziata,Italy,Campania,3165475,Q30031180
 Turin,Italy,Piedmont,3165524,Q33721642
+Tor di Quinto,Italy,Lazio,3165531,
 Tolentino,Italy,The Marches,3165595,Q30031138
 Todi,Italy,Umbria,3165612,Q30031134
 Tivoli,Italy,Lazio,3165624,Q33721330
@@ -18864,6 +18871,7 @@ Novi Ligure,Italy,Piedmont,3172170,Q30028270
 Novate Milanese,Italy,Lombardy,3172184,Q30028259
 Novara,Italy,Piedmont,3172189,Q49280701
 Nova Milanese,Italy,Lombardy,3172191,Q30028248
+Nomentano,Italy,Lazio,3172221,
 Nola,Italy,Campania,3172227,Q30028227
 Noicattaro,Italy,Apulia,3172228,Q30028226
 Noci,Italy,Apulia,3172240,Q30028218
@@ -19184,6 +19192,13 @@ Greco,Italy,Lombardy,6693847,Q3776282
 Infernetto,Italy,Lazio,6698332,Q5195543
 Casal Palocco,Italy,Lazio,6698333,
 Lavinio,Italy,Lazio,7302105,Q1157164
+Della Vittoria,Italy,Lazio,7521542,
+Ostiense,Italy,Lazio,7521545,Q1114050
+Portuense,Italy,Lazio,7521551,
+Trionfale,Italy,Lazio,7521554,
+Gianicolense,Italy,Lazio,7521556,
+Appio Latino,Italy,Lazio,7521558,
+Pinciano,Italy,Lazio,7521561,
 Bellaria-Igea Marina,Italy,Emilia-Romagna,8224092,Q30022702
 Villanova,Italy,Lazio,8378910,Q2526072
 Marina di Ardea-Tor San Lorenzo,Italy,Lazio,8394392,Q18454778
@@ -19194,6 +19209,7 @@ Casa Santa,Italy,Sicily,8948706,Q3661163
 Arpino,Italy,Campania,8948708,Q18436874
 Paolo VI,Italy,Apulia,8948709,Q18448209
 Corigliano Scalo,Italy,Calabria,9003711,Q18429714
+Labaro,Italy,Lazio,9610494,
 Eppan,Italy,Trentino-Alto Adige,9881926,
 Stella,Italy,Campania,10294260,
 San Carlo All'Arena,Italy,Campania,10295350,
@@ -19276,6 +19292,7 @@ Polo Nord,Italy,Piedmont,13607975,
 Centro,Italy,Piedmont,13607979,
 Chieti Scalo,Italy,Abruzzo,13607980,
 Barriera di Orbassano,Italy,Piedmont,13731755,
+Pablo,Italy,Emilia-Romagna,13734305,
 Saint Helier,Jersey,St Helier,3042091,Q147738
 Spanish Town,Jamaica,Saint Catherine Parish,3488465,Q846939
 Savanna-la-Mar,Jamaica,Westmoreland,3488613,Q305508
@@ -20776,6 +20793,7 @@ Bishkek,Kyrgyzstan,Bishkek,1528675,
 Belovodskoye,Kyrgyzstan,Chuy Region,1528702,Q816163
 Bazar-Korgon,Kyrgyzstan,Jalal-Abad Region,1528717,Q1703230
 Batken,Kyrgyzstan,Batken,1528735,Q478031
+Arslanbab,Kyrgyzstan,Jalal-Abad Region,1528817,Q965900
 Ala-Buka,Kyrgyzstan,Jalal-Abad Region,1528875,Q1838800
 Toktogul,Kyrgyzstan,Jalal-Abad Region,1538648,Q1647779
 Kara-Kulja,Kyrgyzstan,Osh Region,8145969,Q3541451
@@ -23012,7 +23030,7 @@ Kampong Kadok,Malaysia,Kelantan,1768664,Q33450270
 Ijok,Malaysia,Selangor,1769014,
 Kampong Dungun,Malaysia,Perak,1769612,Q33450241
 Kampung Cheng,Malaysia,Melaka,1769827,
-Kampung Bukit Baharu,Malaysia,Melaka,1770351,Q33450529
+Kampung Bukit Baharu,Malaysia,Melaka,1770351,Q8253543
 Kampung Baru Subang,Malaysia,Selangor,1771023,Q33450445
 Kampung Baharu Nilai,Malaysia,Negeri Sembilan,1771287,Q33450412
 Kampong Baharu Cheras Batu Sebelas,Malaysia,Selangor,1771298,
@@ -23027,7 +23045,7 @@ Bukit Tambun,Malaysia,Penang,1778262,Q4986967
 Bukit Rambai,Malaysia,Melaka,1778290,Q33426967
 Bukit Gambir,Malaysia,Johor,1778385,Q4986892
 Kampung Bertam Ulu,Malaysia,Melaka,1779395,
-Bentong Town,Malaysia,Pahang,1779790,Q33424423
+Bentong Town,Malaysia,Pahang,1779790,Q818344
 Kampung Batu Empat,Malaysia,Johor,1780841,
 Batu Berendam,Malaysia,Melaka,1780890,Q2621054
 Ayer Itam,Malaysia,Penang,1782366,Q407381
@@ -25811,7 +25829,7 @@ Salonta,Romania,Bihor County,668129,Q16898116
 Săcele,Romania,Brasov County,668314,Q16898142
 Roșiorii de Vede,Romania,Teleorman County,668605,Q16898574
 Roman,Romania,Neamt County,668732,Q16898442
-Râşnov,Romania,Brasov County,668828,Q16898146
+Râșnov,Romania,Brasov County,668828,Q16898146
 Râmnicu Vâlcea,Romania,Valcea County,668872,Q16898625
 Râmnicu Sărat,Romania,Buzau County,668873,Q16898160
 Reşiţa,Romania,Caras-Severin County,668954,Q49280746
@@ -29372,7 +29390,7 @@ Korabelna Storona,Ukraine,Sevastopol City,705008,
 Kostyantynivka,Ukraine,Donetsk,705104,Q165243
 Konotop,Ukraine,Sumy,705135,Q162083
 Slobozhanske,Ukraine,Kharkiv,705183,Q4230273
-Kolomyia,Ukraine,Ivano-Frankivsk,705392,Q52193
+Kolomyya,Ukraine,Ivano-Frankivsk,705392,Q52193
 Khrestivka,Ukraine,Donetsk,705797,Q2496758
 Holubivka,Ukraine,Luhansk,705809,Q2234599
 Kropyvnytskyi,Ukraine,Kirovohrad,705812,Q158292
@@ -29516,7 +29534,8 @@ Tekstylnyk,Ukraine,Donetsk,13561228,
 Podil,Ukraine,Poltava,13561777,
 Kyivskyi,Ukraine,Poltava,13561778,
 Shevchenko,Ukraine,Poltava,13561779,
-Rayon KhTZ,Ukraine,Kharkiv,13561808,
+Kharkiv Tractor Plant Microdistrict,Ukraine,Kharkiv,13561808,
+Pravyi Bereh,Ukraine,Donetsk,13580034,
 Nyvky,Ukraine,Kyiv City,13580041,
 Pozniaky,Ukraine,Kyiv City,13580094,
 Darnytsya,Ukraine,Kyiv City,13580095,
@@ -29566,10 +29585,7 @@ Zarichnyi,Ukraine,Sumy,13607718,
 Tsentralno-Miskyi,Ukraine,Donetsk,13607719,
 Kindrativskyi,Ukraine,Donetsk,13607720,
 Mykytivskyi,Ukraine,Donetsk,13607721,
-Tsentralnyi,Ukraine,Donetsk,13607722,
-Kalmiuskyi,Ukraine,Donetsk,13607723,
-Livoberezhnyi,Ukraine,Donetsk,13607724,
-Prymorskyi,Ukraine,Donetsk,13607725,
+Livyi Bereh,Ukraine,Donetsk,13607724,
 Desnyanskyi,Ukraine,Chernihiv Oblast,13608465,
 Novozavodskyi,Ukraine,Chernihiv Oblast,13608468,
 Hladkivka,Ukraine,Donetsk,13608551,
@@ -29583,20 +29599,13 @@ Karavayevi Dachi,Ukraine,Kyiv City,13645613,
 Pivdenna Borshchahivka,Ukraine,Kyiv City,13645618,
 Novobilychi,Ukraine,Kyiv City,13645622,
 Nova Zabudova,Ukraine,Kyiv City,13645623,
-Industrialnyi,Ukraine,Kharkiv,13680588,
-Kyivskyi,Ukraine,Kharkiv,13680589,
-Nemyshlyanskyi,Ukraine,Kharkiv,13680590,
-Novobavarskyi,Ukraine,Kharkiv,13680594,
 Nova Bavariya,Ukraine,Kharkiv,13680596,
-Osnovyanskyi,Ukraine,Kharkiv,13680597,
-Saltivskyi,Ukraine,Kharkiv,13680598,
-Slobidskyi,Ukraine,Kharkiv,13680599,
-Kholodna Hora,Ukraine,Kharkiv,13680600,
-Shevchenkivskyi,Ukraine,Kharkiv,13680601,
 Kosmichnyi,Ukraine,Zaporizhzhia,13713025,
 Moldavanka,Ukraine,Odesa,13731714,
 Stare misto,Ukraine,Crimea,13733315,
 Azotne,Ukraine,Donetsk,13733365,
+Bohoyavlenskyi,Ukraine,Mykolaiv,13734126,
+Pivdennyi Masyv,Ukraine,Chernivtsi,13734193,
 Yumbe,Uganda,Northern Region,225835,Q2488907
 Wobulenzi,Uganda,Central Region,225858,Q15076215
 Wakiso,Uganda,Central Region,225964,Q1649358
