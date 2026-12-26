@@ -20,6 +20,7 @@ Column definitions and types are in `datapackage.json`.
 
 ### Known limitations
 
+* About 2,400 of the 34,000 rows are districts of a larger city, which GeoNames lists as places in their own right (feature code `PPLX`), for example the Upper West Side in New York and Köpenick in Berlin. The US (about 290), Canada (230), Australia (220), Spain (190) and Germany (180) have the most. The file does not mark them, so counting rows overstates the number of cities: without districts the US has about 3,100, not 3,400, and India about 3,700, not 3,800. To drop them, match `geonameid` to the feature code in [cities15000.zip][cities].
 * `subcountry` is empty for cities that have no first-level region in GeoNames. This includes cities that are a whole state, such as Singapore and Vatican City. It is empty, not `N/A`. By default pandas reads an empty cell as missing (`NaN`). To keep empty strings instead: `pd.read_csv("data/world-cities.csv", keep_default_na=False)`.
 * The name of a city is not unique within a country and subcountry. Some combinations of `country`, `subcountry` and `name` appear more than once. Use `geonameid` to identify a city.
 * `country` uses the ISO names, which are not always the everyday names. For example Vatican City is `Holy See (Vatican City State)`.

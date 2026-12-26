@@ -6,7 +6,7 @@
   },
   "name": "world-cities",
   "title": "Major cities of the world",
-  "description": "India has about 3,800 towns and cities of more than 15,000 people, more than any other country, with the US close behind at 3,400. About 34,000 cities in 244 countries and territories, plus every capital, with country, region, GeoNames id and, for about 80% of them, Wikidata id.",
+  "description": "India has about 3,700 towns and cities of more than 15,000 people listed in GeoNames, more than any other country; the US has about 3,100. About 32,000 towns and cities in 244 countries and territories, every capital and about 2,400 city districts, with country, region, GeoNames id and, for about 80% of them, Wikidata id.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/world-cities.git"
@@ -132,7 +132,7 @@
     {
       "name": "cities-by-country",
       "title": "India has more cities of 15,000 people or more than any other country",
-      "description": "Towns and cities with more than 15,000 inhabitants, plus capitals, by country. Top eight countries.",
+      "description": "Places with more than 15,000 inhabitants in GeoNames, plus capitals, by country. Includes city districts that GeoNames lists separately, such as New York's Upper West Side: about 290 in the US and 40 in India. Top eight countries.",
       "resources": [
         "world-cities"
       ],
@@ -188,7 +188,7 @@
             "field": "cities",
             "type": "quantitative",
             "axis": {
-              "title": "Cities"
+              "title": "Towns, cities and city districts"
             }
           },
           "tooltip": [
