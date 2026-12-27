@@ -6,7 +6,7 @@
   },
   "name": "world-cities",
   "title": "Major cities of the world",
-  "description": "India has about 3,700 towns and cities of more than 15,000 people listed in GeoNames, more than any other country; the US has about 3,100. About 32,000 towns and cities in 244 countries and territories, every capital and about 2,400 city districts, with country, region, GeoNames id and, for about 80% of them, Wikidata id.",
+  "description": "Ten cities of more than 15,000 people are called Springfield, and every one is in the United States. About 32,000 towns and cities in 244 countries and territories, every capital and about 2,400 city districts, with country, region, GeoNames id and, for about 80% of them, Wikidata id.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/world-cities.git"

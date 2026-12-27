@@ -2,7 +2,7 @@
 
 # Major cities of the world
 
-A list of the major cities of the world, with the country and the first-level region each city is in. The data comes from GeoNames.
+Ten cities of more than 15,000 people are called Springfield, and every one is in the United States. This is a list of the major cities of the world, with the country and the first-level region each city is in. The data comes from GeoNames.
 
 Column definitions and types are in `datapackage.json`.
 
