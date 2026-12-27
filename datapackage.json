@@ -130,6 +130,167 @@
   ],
   "views": [
     {
+      "name": "shared-names",
+      "title": "All ten Springfields are in the United States",
+      "description": "The most common names among cities of more than 15,000 people. Each dot is one city: orange in the United States, grey anywhere else.",
+      "resources": [
+        "world-cities"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 400,
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "titleFontWeight": "normal",
+            "gridColor": "#e5e7eb",
+            "domainColor": "#9ca3af",
+            "tickColor": "#9ca3af"
+          },
+          "text": {
+            "fontSize": 12
+          }
+        },
+        "transform": [
+          {
+            "calculate": "datum.country == 'United States' ? 0 : 1",
+            "as": "abroad"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "name"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "k"
+              }
+            ],
+            "groupby": [
+              "name"
+            ],
+            "sort": [
+              {
+                "field": "abroad"
+              },
+              {
+                "field": "country"
+              }
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "dense_rank",
+                "as": "r"
+              }
+            ],
+            "sort": [
+              {
+                "field": "n",
+                "order": "descending"
+              },
+              {
+                "field": "name"
+              }
+            ]
+          },
+          {
+            "filter": "datum.r <= 14"
+          }
+        ],
+        "mark": {
+          "type": "circle",
+          "size": 170,
+          "opacity": 1
+        },
+        "encoding": {
+          "y": {
+            "field": "name",
+            "type": "nominal",
+            "sort": {
+              "field": "r",
+              "op": "min"
+            },
+            "axis": {
+              "title": null,
+              "ticks": false,
+              "domain": false,
+              "labelFontSize": 13,
+              "labelColor": "#111827"
+            }
+          },
+          "x": {
+            "field": "k",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "values": [
+                1,
+                5,
+                10
+              ],
+              "grid": false,
+              "domain": false,
+              "ticks": false
+            },
+            "scale": {
+              "domain": [
+                0.5,
+                10.5
+              ],
+              "nice": false,
+              "zero": false
+            }
+          },
+          "color": {
+            "field": "abroad",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                0,
+                1
+              ],
+              "range": [
+                "#f97316",
+                "#9ca3af"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "name",
+              "title": "City"
+            },
+            {
+              "field": "subcountry",
+              "title": "Region"
+            },
+            {
+              "field": "country",
+              "title": "Country"
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "cities-by-country",
       "title": "India has more cities of 15,000 people or more than any other country",
       "description": "Places with more than 15,000 inhabitants in GeoNames, plus capitals, by country. Includes city districts that GeoNames lists separately, such as New York's Upper West Side: about 290 in the US and 40 in India. Top eight countries.",
@@ -188,7 +349,8 @@
             "field": "cities",
             "type": "quantitative",
             "axis": {
-              "title": "Towns, cities and city districts"
+              "title": "Towns, cities and city districts",
+              "tickCount": 4
             }
           },
           "tooltip": [
