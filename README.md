@@ -2,7 +2,7 @@
 
 # Major cities of the world
 
-Ten cities of more than 15,000 people are called Springfield, and every one is in the United States. This is a list of the major cities of the world, with the country and the first-level region each city is in. The data comes from GeoNames.
+How many cities are there in the world? It depends where you draw the line. [GeoNames][geonames] lists about 32,000 towns and cities with more than 15,000 people, and this is that list, with the country and the first-level region each one is in, plus every capital and about 2,400 districts of larger cities. Ten of them are called Springfield, and every one is in the United States.
 
 Column definitions and types are in `datapackage.json`.
 

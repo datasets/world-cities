@@ -5,8 +5,8 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "name": "world-cities",
-  "title": "Major cities of the world",
-  "description": "Ten cities of more than 15,000 people are called Springfield, and every one is in the United States. About 32,000 towns and cities in 244 countries and territories, every capital and about 2,400 city districts, with country, region, GeoNames id and, for about 80% of them, Wikidata id.",
+  "title": "World cities list: every city of more than 15,000 people",
+  "description": "How many cities are there in the world? It depends where you draw the line: GeoNames lists about 32,000 towns and cities with more than 15,000 people. Here they are, plus about 2,400 city districts, with country, region and GeoNames id, in 244 countries and territories. Ten are called Springfield, all of them in the US.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/world-cities.git"
