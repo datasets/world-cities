@@ -8892,6 +8892,7 @@ Heidenheim an der Brenz,Germany,Baden-Wurttemberg,2907851,Q32055426
 Heidenau,Germany,Saxony,2907887,Q32055397
 Heidelberg,Germany,Baden-Wurttemberg,2907911,Q2966
 Heide,Germany,Schleswig-Holstein,2908032,
+Heerstraße,Germany,State of Berlin,2908290,Q94863
 Hechingen,Germany,Baden-Wurttemberg,2908495,Q32054927
 Hausbruch,Germany,Hamburg,2908942,
 Hattingen,Germany,North Rhine-Westphalia,2909230,Q32054087
@@ -12759,7 +12760,7 @@ South Ruislip,United Kingdom,England,12048027,Q7568353
 Wealdstone,United Kingdom,England,12048038,
 East Barnet,United Kingdom,England,12048142,
 Perry Vale,United Kingdom,England,12048177,
-Furzedown,United Kingdom,England,12048252,
+Furzedown,United Kingdom,England,12048252,Q3091089
 Queenstown,United Kingdom,England,12048257,
 Valence,United Kingdom,England,12048287,
 Seven Sisters,United Kingdom,England,12048325,Q2639390
@@ -12768,7 +12769,7 @@ Mayesbrook,United Kingdom,England,12048347,
 Parsloes,United Kingdom,England,12048362,
 Latchmere,United Kingdom,England,12048372,
 Washwood Heath,United Kingdom,England,12076699,Q7972639
-Nigg,United Kingdom,Scotland,13269454,
+Nigg,United Kingdom,Scotland,13269454,Q7033125
 Primrose Place,United Kingdom,England,13353776,
 Saint George's,Grenada,Saint George Parish,3579925,Q41547
 Zugdidi,Georgia,Samegrelo and Zemo Svaneti,610824,Q185336
@@ -16903,6 +16904,7 @@ Anekal,India,Karnataka,1278609,Q588701
 Andol,India,Telangana,1278621,Q3424024
 Anthiyur,India,Tamil Nadu,1278622,Q585742
 Āndippatti,India,Tamil Nadu,1278625,Q591467
+Anchal,India,Kerala,1278654,Q4752594
 Anantnag,India,Jammu and Kashmir,1278667,Q11360899
 Anantapur,India,Andhra Pradesh,1278672,Q760144
 Anandpur,India,Punjab,1278676,Q589664
@@ -17011,7 +17013,6 @@ Maheshtala,India,West Bengal,1348843,Q1807947
 Monoharpur,India,West Bengal,1349041,Q1125517
 Badāmibāgh,India,Jammu and Kashmir,1429898,
 Soyībug,India,Jammu and Kashmir,1430991,Q26791999
-Hanjishart,India,Jammu and Kashmir,1431383,Q32304823
 Brāhmanān di Bāri,India,Jammu and Kashmir,1439850,
 Kheri Nāngal,India,Haryana,1442266,
 Jharoda Kalān,India,Delhi,1443367,Q15229557
@@ -17585,6 +17586,7 @@ Marutharōd,India,Kerala,11477730,
 Ūttukuli,India,Tamil Nadu,11484545,
 Mēppādam,India,Kerala,11484907,
 Kumārapuram,India,Kerala,11484935,
+Chadayamangalam,India,Kerala,11487165,
 Vakkam,India,Kerala,11487287,
 Kīlattingal,India,Kerala,11487291,
 Vellūr,India,Kerala,11487382,
@@ -18045,7 +18047,6 @@ Kanpur Cantonment,India,Uttar Pradesh,13645699,
 Nani Daman,India,Dadra and Nagar Haveli and Daman and Diu,13665129,
 Cooper's Camp,India,West Bengal,13731844,
 Baeiapur,India,Uttar Pradesh,13732932,
-Hanjishart,India,Jammu and Kashmir,13734198,
 Zaxo,Iraq,Duhok,89570,Q167800
 Umm Qaşr,Iraq,Basra,89824,Q842407
 Ţūz Khūrmātū,Iraq,Salah ad Din,90026,Q1023334
@@ -18122,6 +18123,7 @@ Al-Kut,Iraq,Wasit,99131,Q328030
 Kufa,Iraq,Najaf,99135,Q186234
 Khāliş,Iraq,Diyala,99169,Q2617652
 Nāḩiyat al Iskandarīyah,Iraq,Babil,99226,Q1029787
+Nāḩiyat Alī ash Sharqī,Iraq,Maysan,99283,Q4118073
 ‘Alī al Gharbī,Iraq,Maysan,99306,Q26840630
 Al Hindīyah,Iraq,Karbala,99344,Q2617657
 Al Hillah,Iraq,Babil,99347,Q243846
@@ -21627,8 +21629,10 @@ Strășeni,"Moldova, Republic of",Straseni,617302,Q2006102
 Bilicenii Vechi,"Moldova, Republic of",Singerei,617345,Q2448288
 Soroca,"Moldova, Republic of",Soroca District,617367,Q853785
 Slobozia,"Moldova, Republic of",Transnistria,617381,Q603400
+Rîşcani,"Moldova, Republic of",Chisinau Municipality,617484,Q2038449
 Rîbniţa,"Moldova, Republic of",Transnistria,617486,Q216363
 Orhei,"Moldova, Republic of",Orhei,617638,Q423258
+Ciocana,"Moldova, Republic of",Chisinau Municipality,617695,Q1092642
 Hînceşti,"Moldova, Republic of",Hincesti,617993,Q1141853
 Codru,"Moldova, Republic of",Chisinau Municipality,618054,Q642008
 Căuşeni,"Moldova, Republic of",Causeni,618120,Q657744
@@ -21640,8 +21644,11 @@ Comrat,"Moldova, Republic of",Gagauzia,618405,Q241122
 Chisinau,"Moldova, Republic of",Chisinau Municipality,618426,Q21197
 Ceadîr-Lunga,"Moldova, Republic of",Gagauzia,618450,Q1012924
 Cahul,"Moldova, Republic of",Cahul,618456,Q503469
+Buiucani,"Moldova, Republic of",Chisinau Municipality,618525,Q1003159
+Sectorul Botanica,"Moldova, Republic of",Chisinau Municipality,618530,Q894628
 Bender,"Moldova, Republic of",Bender Municipality,618577,Q192176
 Bălţi,"Moldova, Republic of",Balti,618605,
+Centru,"Moldova, Republic of",Chisinau Municipality,829670,Q1054385
 Podgorica,Montenegro,Podgorica,3193044,Q23564
 Pljevlja,Montenegro,Pljevlja,3193161,Q211343
 Nikšić,Montenegro,Opstina Niksic,3194494,Q200733
@@ -22102,13 +22109,13 @@ Guerou,Mauritania,Assaba,12718653,
 Mbera,Mauritania,Hodh Ech Chargi,12718654,Q113014996
 Plymouth,Montserrat,Saint Anthony,3578069,Q30990
 Brades,Montserrat,Saint Peter,7266440,Q31006
-Żabbar,Malta,,2562266,Q20923006
-Valletta,Malta,,2562305,Q20924973
-Sliema,Malta,,2562501,Q20922948
-San Pawl il-Baħar,Malta,,2562541,Q54556713
-Qormi,Malta,,2562629,Q20924992
-Mosta,Malta,,2562704,Q20924999
-Birkirkara,Malta,,2563191,Q31503499
+Żabbar,Malta,Port,2562266,Q20923006
+Valletta,Malta,Port,2562305,Q20924973
+Sliema,Malta,Eastern,2562501,Q20922948
+San Pawl il-Baħar,Malta,Northern,2562541,Q54556713
+Qormi,Malta,Southern,2562629,Q20924992
+Mosta,Malta,Northern,2562704,Q20924999
+Birkirkara,Malta,Eastern,2563191,Q31503499
 Vacoas,Mauritius,Plaines Wilhems,933945,Q27759738
 Triolet,Mauritius,Pamplemousses,933959,Q641130
 Saint Pierre,Mauritius,Moka,934032,Q1154985
@@ -24211,7 +24218,7 @@ Victoria,Philippines,Calabarzon,1680018,Q75953
 Victoria,Philippines,Mimaropa,1680019,Q107618
 Veruela,Philippines,Caraga,1680040,Q627349
 Valenzuela,Philippines,National Capital Region,1680102,
-NIA Valencia,Philippines,Northern Mindanao,1680116,
+Valencia,Philippines,Northern Mindanao,1680116,
 Urdaneta,Philippines,Ilocos,1680197,Q43168
 Ualog,Philippines,Western Visayas,1680505,Q31567264
 Tupi,Philippines,Soccsksargen,1680613,Q174055
@@ -25531,7 +25538,7 @@ Dūrā,"Palestine, State of",West Bank,284011,Q2435966
 Bethlehem,"Palestine, State of",West Bank,284315,Q5776
 Bayt Jālā,"Palestine, State of",West Bank,284324,Q803984
 Bayt Ḩanīnā,"Palestine, State of",West Bank,284335,Q2919614
-Battir,"Palestine, State of",West Bank,284375,
+Beitar Illit,"Palestine, State of",West Bank,284375,
 Banī Na‘īm,"Palestine, State of",West Bank,284431,Q2918596
 Balāţah,"Palestine, State of",West Bank,284446,Q2880573
 Az̧ Z̧āhirīyah,"Palestine, State of",West Bank,284486,Q600680
@@ -26264,7 +26271,6 @@ Pridonskoy,Russian Federation,Voronezh Oblast,505421,Q1718256
 Povorino,Russian Federation,Voronezh Oblast,505806,Q179495
 Kotlovka,Russian Federation,Moscow,506043,Q1963145
 Annino,Russian Federation,Moscow,506117,Q4066675
-Port-Vladimir,Russian Federation,Murmansk,506182,
 Polyarnyye Zori,Russian Federation,Murmansk,506762,Q182918
 Polyarnyy,Russian Federation,Murmansk,506763,Q182935
 Pokrovskoye-Streshnëvo,Russian Federation,Moscow,507338,Q2367649
@@ -28329,7 +28335,7 @@ Dänew,Turkmenistan,Lebap,1219525,Q5320159
 Çaşgyn,Turkmenistan,Mary,1219638,Q17070452
 Türkmenabat,Turkmenistan,Lebap,1219649,Q487684
 Bayramaly,Turkmenistan,Mary,1219762,Q812715
-Şabat,Turkmenistan,,1514745,Q13638193
+Şabat,Turkmenistan,Dasoguz,1514745,Q13638193
 Gazojak,Turkmenistan,Lebap,1514792,Q4131635
 Zaouiet Sousse,Tunisia,Sousse Governorate,2463941,Q3574797
 Zaghouan,Tunisia,Zaghouan Governorate,2464041,Q12912434
@@ -28640,6 +28646,7 @@ Dinar,Türkiye,Afyonkarahisar Province,316634,Q933815
 Develi,Türkiye,Kayseri,316795,Q1012921
 Denizli,Türkiye,Denizli,317109,Q170967
 Demirci,Türkiye,Manisa,317241,Q1011968
+Davutlar,Türkiye,Aydin,317515,Q3233819
 Dargeçit,Türkiye,Mardin,317587,Q49277371
 Darende,Türkiye,Malatya,317588,Q1003964
 Çumra,Türkiye,Konya,317844,Q1922408
@@ -29539,11 +29546,11 @@ Pravyi Bereh,Ukraine,Donetsk,13580034,
 Nyvky,Ukraine,Kyiv City,13580041,
 Pozniaky,Ukraine,Kyiv City,13580094,
 Darnytsya,Ukraine,Kyiv City,13580095,
-Berezniaky,Ukraine,Kyiv City,13580096,
+Bereznyaky,Ukraine,Kyiv City,13580096,
 Voskresenka,Ukraine,Kyiv City,13580098,
 Stare Misto,Ukraine,Kyiv City,13580099,
-Lypky,Ukraine,Kyiv City,13580102,
 Vynohradar,Ukraine,Kyiv City,13580103,
+Teremky-I,Ukraine,Kyiv City,13580109,
 Teremky-II,Ukraine,Kyiv City,13580111,
 Teremky,Ukraine,Kyiv City,13580112,
 Vidradnyi,Ukraine,Kyiv City,13580113,
@@ -29600,12 +29607,15 @@ Pivdenna Borshchahivka,Ukraine,Kyiv City,13645618,
 Novobilychi,Ukraine,Kyiv City,13645622,
 Nova Zabudova,Ukraine,Kyiv City,13645623,
 Nova Bavariya,Ukraine,Kharkiv,13680596,
+Kholodna Hora,Ukraine,Kharkiv,13680600,
 Kosmichnyi,Ukraine,Zaporizhzhia,13713025,
 Moldavanka,Ukraine,Odesa,13731714,
 Stare misto,Ukraine,Crimea,13733315,
 Azotne,Ukraine,Donetsk,13733365,
 Bohoyavlenskyi,Ukraine,Mykolaiv,13734126,
 Pivdennyi Masyv,Ukraine,Chernivtsi,13734193,
+Vyshenka,Ukraine,Vinnytsia,13734368,
+Novi Budynky,Ukraine,Kharkiv,13734402,
 Yumbe,Uganda,Northern Region,225835,Q2488907
 Wobulenzi,Uganda,Central Region,225858,Q15076215
 Wakiso,Uganda,Central Region,225964,Q1649358
